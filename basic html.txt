@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <meta charset="UTF-8">
+    <head>
+        <title> my website</title>
+    </head>
+    <div>
+    <body>
+        <h3> vizag kundan restaurant</h3>
+        <h1> FOOD MENU </h2>
+        <!-- we can just understand the basics -->
+         <p> </p>
+         <img src="https://blog.swiggy.com/wp-content/uploads/2023/10/Image-4-Veg-Thalis-1024x538.png" alt="A meal">
+         <a href="https://kundan.restaurent/wp.content">visit our link</a>
+         <div>
+         <ul>
+            <li><h2> Salad</h2>
+                <figure>
+                    <img src="https://cdn1.foodviva.com/static-content/food-images/salad-recipes/vegetable-salad-recipe/vegetable-salad-recipe.jpg"alt="A salad">
+                    <div>
+                    <figcaption>
+                        A tasty salad
+                    </figcaption>
+                    </div>
+                    <ol>
+                        <li> Caesar Salad.</li>
+                        <li>
+                            Greek Salad (Horiatiki Salata)
+                        </li>
+                        <li>Nicoise Salad.</li>
+                    </ol>
+                </figure>
+            </li>
+
+         </ul>
+         </div>
+         <ul>
+            <li>
+                <h2> Egg </h2>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN8cDCp3a4UQyJ3VqZmxWJrMSGTplR7oqQAQ&s" alt="a egg">
+                <ol>
+                    <li>
+                        egg rice
+                    </li>
+                    <li>
+                        fried egg
+                    </li>
+                    <li>
+                        baked eggs
+                    </li>
+                </ol>
+            </li>
+         </ul>
+         <ul>
+            <li>
+                <h2>
+                    Biriyani
+                </h2>
+                <figure>
+                <img src="https://bonmasala.com/wp-content/uploads/2022/10/mutton-biriyani-recipe.jpeg" alt="a pot of biriyani">
+                <figcaption>
+                    A pot of biriyani
+                </figcaption>
+                <ol>
+                    <li> chicken biriyani</li>
+                    <li>
+                        mutton biriyani
+                    </li>
+                    <li>
+                        prawns biriyani
+                    </li>
+                    <li>
+                        chicken dum biriyani
+                    </li>
+                </ol>
+                </figure>
+            </li>
+         </ul>
+    </body>
+</div>
+</html>
